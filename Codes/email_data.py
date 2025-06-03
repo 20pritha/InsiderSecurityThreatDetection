@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Step 1: Read the CSV file and parse the 'date' column as datetime
-df = pd.read_csv("email.csv", parse_dates=["date"])
+df = pd.read_csv("../Dataset/email.csv", parse_dates=["date"])
 
 # Step 2: Define the cutoff date (May 1, 2011)
 cutoff = pd.Timestamp("2011-05-01")
@@ -22,3 +22,7 @@ print(df.head(10))
 # Step 7: Display the last 10 rows of the cleaned DataFrame
 print("Last 10 rows:")
 print(df.tail(10))
+
+# Step 8: Display column names as a list to verify
+column_list = df.columns.tolist()
+print("Columns:", column_list)
